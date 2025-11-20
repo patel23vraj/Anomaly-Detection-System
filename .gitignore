@@ -1,0 +1,7 @@
+venv/
+venv_py311/
+data/
+models/
+outputs/
+*.pyc
+__pycache__/
